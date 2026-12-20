@@ -33,7 +33,8 @@ print(df)
 ```
 
 ## Output
-<img width="933" height="407" alt="image" src="https://github.com/user-attachments/assets/9356626b-3cd5-4974-a77c-1c8353d6ca8d" />
+<img width="488" height="383" alt="image" src="https://github.com/user-attachments/assets/aa6e60e1-9d70-46b5-adc0-eb89f8f11cd5" />
+
 
 ## Result
 The program executed successfully.
